@@ -1,0 +1,278 @@
+.subject-bar {
+	height: 8px;
+	border-radius: 4px;
+	background: #e5e7eb;
+	flex: 1;
+	margin-right: 8px;
+	position: relative;
+	overflow: hidden;
+}
+.subject-bar-fill {
+	display: block;
+	height: 100%;
+	border-radius: 4px;
+}
+.subject-bar-fill.yellow {
+	background: #fde047;
+}
+.subject-bar-fill.blue {
+	background: #60a5fa;
+}
+.subject-bar-fill.green {
+	background: #34d399;
+}
+
+.student-dashboard {
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: #f7f8fa;
+	min-height: 100vh;
+	padding: 0;
+}
+
+.dashboard-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 32px 32px 0 32px;
+	background: #fff;
+	border-bottom: 1px solid #e5e7eb;
+}
+.student-info {
+	font-size: 1rem;
+	color: #555;
+}
+.dashboard-actions {
+	display: flex;
+	gap: 16px;
+}
+.notification-btn {
+	position: relative;
+	background: none;
+	border: none;
+	cursor: pointer;
+	font-size: 1.2rem;
+}
+.notification-count {
+	position: absolute;
+	top: -8px;
+	right: -8px;
+	background: #e11d48;
+	color: #fff;
+	border-radius: 50%;
+	padding: 2px 6px;
+	font-size: 0.8rem;
+}
+	.scan-btn, .logout-btn {
+		background: #e11d48;
+		color: #fff;
+		border: none;
+		border-radius: 6px;
+		padding: 8px 20px;
+		font-size: 1rem;
+		font-weight: 600;
+		cursor: pointer;
+		box-shadow: 0 2px 8px rgba(225,29,72,0.08);
+		transition: background 0.2s, box-shadow 0.2s;
+	}
+	.scan-btn:hover, .logout-btn:hover {
+		background: #be123c;
+		box-shadow: 0 4px 12px rgba(225,29,72,0.15);
+}
+
+/* QR Scanner Styles */
+.qr-scanner-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 24px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  max-width: 600px;
+}
+
+.qr-scanner-video {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  border-radius: 8px;
+  background: #000;
+  margin-bottom: 16px;
+}
+
+.qr-scanner-container p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+
+.dashboard-stats {
+	display: flex;
+	justify-content: space-between;
+	gap: 24px;
+	padding: 32px;
+}
+.stat-card {
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+	padding: 24px 32px;
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	min-width: 180px;
+}
+.stat-icon {
+	font-size: 2rem;
+	margin-bottom: 8px;
+}
+.stat-label {
+	color: #888;
+	font-size: 1rem;
+}
+.stat-value {
+	font-size: 1.5rem;
+	font-weight: 600;
+	margin-top: 4px;
+}
+
+.attendance-section {
+	background: #fff;
+	margin: 32px;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+	padding: 24px 32px;
+}
+.attendance-section h3 {
+	margin-bottom: 4px;
+}
+.attendance-subtitle {
+	color: #888;
+	font-size: 0.95rem;
+	margin-bottom: 16px;
+	display: block;
+}
+.periods-grid {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 18px;
+	margin-top: 12px;
+}
+.period-card {
+	background: #f3f4f6;
+	border-radius: 8px;
+	padding: 16px;
+	text-align: center;
+	box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+	font-size: 1rem;
+	position: relative;
+}
+.period-card.present .status {
+	background: #d1fae5;
+	color: #059669;
+	border-radius: 6px;
+	padding: 2px 10px;
+	font-size: 0.95rem;
+	margin-top: 8px;
+	display: inline-block;
+}
+.period-card.absent .status {
+	background: #fee2e2;
+	color: #b91c1c;
+	border-radius: 6px;
+	padding: 2px 10px;
+	font-size: 0.95rem;
+	margin-top: 8px;
+	display: inline-block;
+}
+
+.bottom-section {
+	display: flex;
+	gap: 32px;
+	margin: 32px;
+}
+.subject-attendance, .upcoming-exams {
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+	padding: 24px 32px;
+	flex: 1;
+}
+.subject-attendance h4, .upcoming-exams h4 {
+	margin-bottom: 4px;
+}
+.subject-list {
+	margin-top: 16px;
+}
+.subject-item {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 14px;
+}
+.subject-bar {
+	height: 8px;
+	border-radius: 4px;
+	background: #e5e7eb;
+	flex: 1;
+	margin-right: 8px;
+	position: relative;
+}
+.subject-percent {
+	font-weight: 600;
+	font-size: 1rem;
+	min-width: 40px;
+	text-align: right;
+}
+.subject-percent.yellow {
+	color: #eab308;
+}
+.subject-percent.blue {
+	color: #2563eb;
+}
+.subject-percent.green {
+	color: #059669;
+}
+
+.exam-list {
+	margin-top: 16px;
+}
+.exam-item {
+	background: #f3f4f6;
+	border-radius: 8px;
+	padding: 14px 18px;
+	margin-bottom: 12px;
+	box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+.exam-title {
+	font-weight: 600;
+	font-size: 1.1rem;
+}
+.exam-type {
+	color: #888;
+	font-size: 0.95rem;
+}
+.exam-date, .exam-hall, .exam-days {
+	font-size: 0.95rem;
+	color: #555;
+}
+
+@media (max-width: 1100px) {
+	.dashboard-stats {
+		flex-direction: column;
+		gap: 16px;
+	}
+	.bottom-section {
+		flex-direction: column;
+		gap: 16px;
+	}
+	.periods-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
